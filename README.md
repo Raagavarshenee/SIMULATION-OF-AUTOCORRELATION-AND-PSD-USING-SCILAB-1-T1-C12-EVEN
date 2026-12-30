@@ -90,6 +90,10 @@ ylabel("Power");
 OUTPUT:
 <img width="1597" height="1080" alt="WhatsApp Image 2026-12-29 at 8 05 04 PM" src="https://github.com/user-attachments/assets/1a7cfb3d-4932-4ad9-8f54-664b40941f56" />
 
+MARK SPLIT-UP:
+<img width="1600" height="321" alt="WhatsApp Image 2026-12-30 at 2 30 42 PM" src="https://github.com/user-attachments/assets/eeb5bd6d-e0ca-467a-905b-28ffdad527c9" />
+
+
 
 RESULT:
 Thus, autocorrelation and PSD are simulated using scilab software.
